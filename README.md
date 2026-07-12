@@ -1,29 +1,12 @@
 # Hi, I'm Hari Prakash 👋
 
-🎓 Electronics and Communication Engineering Student
+ECE Student | Python | Embedded Systems | AI
 
-I enjoy turning ideas into practical projects by combining software and electronics. My interests lie in Python, embedded systems, and artificial intelligence. I believe the best way to learn is by building, experimenting, and continuously improving.
+I enjoy building projects that combine software and hardware while continuously learning and exploring new technologies.
 
-## What I'm Exploring
-- 🐍 Python Programming
-- ⚡ Embedded Systems & IoT
-- 🤖 Artificial Intelligence
-- 🌱 Open Source & GitHub
+**Tech:** Python • C • Git • GitHub • ESP32 • VS Code
 
-## Tech Stack
-- Python
-- C
-- Git & GitHub
-- ESP32
-- VS Code
-
-## Current Focus
-I'm building projects that strengthen my problem-solving skills while exploring the intersection of software and hardware.
-
-## Beyond Coding
-I enjoy participating in hackathons, experimenting with new technologies, and learning something new every day.
-
-> *"Build with purpose. Learn with curiosity. Improve with every project."*## Hi there 👋
+> *Keep building. Keep learning.*
 
 <!--
 **haritech-dev/haritech-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
