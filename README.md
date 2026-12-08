@@ -80,13 +80,7 @@ Exploring modern frontend development and building interactive web applications 
 
 ---
 
-## 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=haritech-dev&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=haritech-dev&layout=compact&theme=tokyonight)
-
----
 
 ## 🤝 Connect With Me
 
